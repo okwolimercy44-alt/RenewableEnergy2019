@@ -1,0 +1,9 @@
+# Excel temporary lock files (created while a workbook is open)
+~$*
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Mac system files
+.DS_Store
